@@ -11,6 +11,7 @@ dependencies = [
     "kagglehub>=1.0.3",
     "matplotlib>=3.11.2",
     "lightgbm>=4.7.0",
+    "streamlit>=1.68.0",
 ]
 
 [tool.uv]
