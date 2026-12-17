@@ -5,3 +5,5 @@ __pycache__/
 venv/
 .env
 project/models/
+project/data/
+self_study/self_study_data/

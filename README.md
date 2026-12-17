@@ -58,3 +58,8 @@ See section 12 of the notebook for the discussion of these results, the design c
 ## Data
 
 The project dataset is synthetic; as the brief states, results demonstrate recommender-system methodology rather than performance on a real platform. The self-study notebooks use MovieLens `ml-latest-small` from [GroupLens](https://grouplens.org/datasets/movielens/latest/).
+
+The data files are not included in this repository; the saved notebook outputs show every result without them. To run the notebooks:
+
+- **Project:** place the course dataset (`users.csv`, `videos.csv`, `interactions.csv`) in `project/data/`.
+- **Self-study:** download `ml-latest-small` from [GroupLens](https://grouplens.org/datasets/movielens/latest/) and place its CSV files in `self_study/self_study_data/`.
